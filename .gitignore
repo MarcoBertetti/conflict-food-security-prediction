@@ -1,0 +1,18 @@
+# ACLED data may not be redistributed (ACLED terms of use)
+data_2023/acled_data/all/*
+data_2023/acled_data/processed/*
+!data_2023/acled_data/all/README.md
+!data_2023/acled_data/processed/README.md
+# raw FEWS NET shapefiles (download from fews.net)
+data_2023/fews_data/*
+!data_2023/fews_data/processed/
+data_2023/fews_data/processed/*
+!data_2023/fews_data/processed/mapped_full_baseline_v2.parquet
+# generated outputs
+notebooks/figures_fixed/
+notebooks/output_fixed/
+notebooks/catboost_info/
+catboost_info/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
