@@ -1,0 +1,15 @@
+{
+  "title": "Replication code for: Conflict-event data and food-security prediction: Evidence from historical assessments",
+  "upload_type": "software",
+  "description": "Replication code for the study 'Conflict-event data and food-security prediction: Evidence from historical assessments'. The notebooks process FEWS NET food-security assessments, merge them with ACLED conflict-event data, run multi-scale correlation analysis, and compare rule-based and machine-learning predictions of district-level IPC classifications with and without conflict features. Includes the FEWS NET-derived district panel. ACLED data are not redistributed; the README gives the export settings needed to reproduce the analysis.",
+  "creators": [
+    {"name": "Bertetti, Marco", "affiliation": "Bartlett School of Environment, Energy and Resources, University College London"},
+    {"name": "Calzadilla, Alvaro", "affiliation": "Bartlett School of Environment, Energy and Resources, University College London"},
+    {"name": "Lotti, Lorenzo", "affiliation": "Bartlett School of Environment, Energy and Resources, University College London"},
+    {"name": "Capra, Licia", "affiliation": "Department of Computer Science, University College London"},
+    {"name": "Agnolucci, Paolo", "affiliation": "Bartlett School of Environment, Energy and Resources, University College London"}
+  ],
+  "license": "MIT",
+  "keywords": ["food security", "conflict", "early warning", "machine learning", "FEWS NET", "ACLED", "IPC"],
+  "access_right": "open"
+}
